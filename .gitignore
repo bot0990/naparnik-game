@@ -1,0 +1,19 @@
+# Локальные секреты и данные
+config/database.local.php
+config/admin.local.php
+logs/
+storage/rate_limit/*.json
+!storage/rate_limit/.gitkeep
+
+# Загруженные файлы пользователей
+uploads/avatars/*
+!uploads/avatars/.htaccess
+!uploads/avatars/.gitkeep
+
+# ОС и IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~

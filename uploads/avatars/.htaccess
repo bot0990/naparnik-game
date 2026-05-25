@@ -1,0 +1,4 @@
+# Разрешить прямой доступ к файлам аватаров (если Apache отдаёт статику)
+<IfModule mod_authz_core.c>
+    Require all granted
+</IfModule>
