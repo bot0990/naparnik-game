@@ -27,6 +27,12 @@
 - `admin/` — админ-панель и статистика
 - `database/schema.sql` — схема MySQL
 
+## GitHub
+
+Репозиторий: [github.com/Molodkin/naparnik-game](https://github.com/Molodkin/naparnik-game)
+
+После клонирования не забудьте `config/database.local.php` (см. `database.local.example.php`).
+
 ## Лицензия
 
 Учебный проект.
