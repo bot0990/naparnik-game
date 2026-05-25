@@ -29,7 +29,7 @@
 
 ## GitHub
 
-Репозиторий: [github.com/Molodkin/naparnik-game](https://github.com/Molodkin/naparnik-game)
+Репозиторий: [github.com/bot0990/naparnik-game](https://github.com/bot0990/naparnik-game)
 
 После клонирования не забудьте `config/database.local.php` (см. `database.local.example.php`).
 
